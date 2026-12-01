@@ -16,6 +16,9 @@ neovim = "latest"
 # Terminal Multiplexer
 tmux = "latest"
 
+# Markdown Reader
+glow = "latest"
+
 # Modern Unix
 fzf = "latest"
 eza = "latest"
