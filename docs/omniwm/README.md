@@ -2,8 +2,8 @@
 
 Managed targets:
 
-- `~/.config/omniwm/settings.toml`
-- `~/.config/omniwm/shell/shell.toml`
+- `~/.config/omniwm/settings.luau`
+- `~/.config/omniwm/shell/shell.luau`
 
 ## Key Changes
 
@@ -12,15 +12,15 @@ Managed targets:
 - Assigns workspaces 1, 2, and 3 to the main, secondary, and tertiary displays.
 - Uses 6 pt gaps and outer margins, with a 30 pt top margin.
 - Places the workspace bar over the menu bar, with the OmniWM, workspaces, and scratchpads widgets on the leading side.
-- Uses custom monitor routing with saved two-display home and three-display office arrangements.
+- Uses custom monitor routing with saved two-display home, three-display office, and three-display remote arrangements.
 - Sets minimum layout sizes for Codex, Commander One, Chrome, Zed, Safari, Zen, Firefox, Dia, Spotify, Discord, Ghostty, Outlook, and Messages.
 - Enables the window switcher, with Command-Tab scoped to the active workspace and Option-Tab scoped to all workspaces.
 - Keeps the four-finger Overview gesture while disabling trackpad column scrolling, workspace swipes, and window move or resize gestures.
-- Disables focus-follows-mouse, window borders, clipboard history, the Quake terminal, and IPC for `omniwmctl`.
+- Disables focus-follows-mouse, window borders, app theming, clipboard history, the Quake terminal, and IPC for `omniwmctl`.
 
 ## Keymap
 
-These keymaps are stored in the `hotkeys` entries of `~/.config/omniwm/settings.toml`. OmniWM actions not listed here are unassigned.
+These keymaps are stored in the `hotkeys` entries of `~/.config/omniwm/settings.luau`. Command palette and Overview internal actions keep their default bindings; all other OmniWM actions not listed here are unassigned.
 
 | Area                | Key                                  | Action                                                                        |
 | ------------------- | ------------------------------------ | ----------------------------------------------------------------------------- |
@@ -49,3 +49,5 @@ These keymaps are stored in the `hotkeys` entries of `~/.config/omniwm/settings.
 | Scratchpad          | `Option+Shift+backquote`             | Toggle the focused window's assignment to scratchpad 1.                       |
 | Menu                | `Ctrl+Option+m`                      | Open Menu Anywhere.                                                           |
 | Overview            | `Ctrl+Option+o`                      | Toggle Overview.                                                              |
+| History             | `Option+Cmd+z`                       | Undo the last layout action.                                                  |
+| History             | `Option+Shift+Cmd+z`                 | Redo the last undone layout action.                                           |
