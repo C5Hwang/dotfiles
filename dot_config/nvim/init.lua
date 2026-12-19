@@ -4,7 +4,7 @@ vim.g.maplocalleader = "\\"
 
 -- ======== Startup ========
 if vim.g.vscode then
-  require("vscode.keymaps")
+  require("vsc.keymaps")
 else
   -- Over SSH, use OSC 52 so yank/put go through the local terminal's clipboard
   if vim.env.SSH_TTY then
